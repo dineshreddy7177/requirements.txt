@@ -1,1 +1,1 @@
-streamlit[snowflake]
+snowflake-connector-python[pandas]
